@@ -2,7 +2,7 @@
   "author": "Nadim <nadim.boustani@gmail.com> (https://github.com/bnadim)",
   "name": "prettyoutput",
   "description": "Librarie to format js/json objects into a YAML-style colored output. Especially useful to pretty print logs. Performant (benchmarks)",
-  "version": "1.2.0",
+  "version": "1.2.0-lineaje-01",
   "homepage": "http://github.com/keepitcool/prettyoutput",
   "keywords": [
     "json",
@@ -19,13 +19,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/keepitcool/prettyoutput.git"
+    "url": "https://github.com/lineaje-labs-gos/keepitcool-prettyoutput"
   },
   "bugs": {
     "url": "https://github.com/keepitcool/prettyoutput/issues"
   },
   "main": "./lib/prettyoutput",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "scripts": {
     "fmt": "prettier --print-width 140 --tab-width=4 --single-quote --bracket-spacing --no-semi --color --write \"{.,{test,lib,benchmark}/**/}/*.js\"",
     "check-fmt": "prettier --print-width 140 --tab-width=4 --single-quote --bracket-spacing --no-semi --list-different \"{.,{test,lib,benchmark}/**/}/*.js\"",
